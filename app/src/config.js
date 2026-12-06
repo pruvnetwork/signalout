@@ -34,10 +34,10 @@ export const UNIT = 10_000n; // token units (6 decimals) per cent
 
 // Filled in after the mainnet run: tx hashes shown in the site's Proof table.
 export const PROOF = [
-  { key: "tapeout", tx: "0xead20fe1ace2b99578fc295148ba0c5465d98f07e34b60dbe28dc6ee352fc866", },
-  { key: "deploy", tx: "0xd7b70bc157cd01572a0d8c0df385ba16e91fc4bf522ca00896b0f5c2c39d7690", },
+  { key: "tapeout", tx: "0xead20fe1ace2b99578fc295148ba0c5465d98f07e34b60dbe28dc6ee352fc866" , },
+  { key: "deploy", tx: "0xd7b70bc157cd01572a0d8c0df385ba16e91fc4bf522ca00896b0f5c2c39d7690" , },
   { key: "open", tx: null },
   { key: "settle", tx: null },
   { key: "fraud", tx: null, alarm: true },
 ];
-export const LINKS = { video: "", github: "" };
+export const LINKS = { video: "", github: "https://github.com/pruvnetwork/signalout" };

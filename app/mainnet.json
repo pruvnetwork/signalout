@@ -1,1 +1,10 @@
-{"processor":"0xFeAc623d23146f6b423d7dBF4F757D0699EF66Ba","transistors":"0xCfE99146590A98fCF86b91CC2bdb2ba9881C2FEC","chipId":"1","signalOut":"0xd88634BaD2119BCC51675Ea85DE15370649A1Ac1","tapeoutTx":"0xead20fe1ace2b99578fc295148ba0c5465d98f07e34b60dbe28dc6ee352fc866","deployTx":"0xd7b70bc157cd01572a0d8c0df385ba16e91fc4bf522ca00896b0f5c2c39d7690"}
+{
+ "processor": "0xFeAc623d23146f6b423d7dBF4F757D0699EF66Ba",
+ "transistors": "0xCfE99146590A98fCF86b91CC2bdb2ba9881C2FEC",
+ "chipId": "1",
+ "signalOut": "0xd88634BaD2119BCC51675Ea85DE15370649A1Ac1",
+ "tapeoutTx": "0xead20fe1ace2b99578fc295148ba0c5465d98f07e34b60dbe28dc6ee352fc866",
+ "deployTx": "0xd7b70bc157cd01572a0d8c0df385ba16e91fc4bf522ca00896b0f5c2c39d7690",
+ "site": "https://signalout.vercel.app",
+ "github": "https://github.com/pruvnetwork/signalout"
+}
