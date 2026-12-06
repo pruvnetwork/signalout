@@ -1,0 +1,14 @@
+import { chromium } from "playwright-core";
+const b = await chromium.launch({ executablePath: "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", headless: true });
+const p = await (await b.newContext({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 2, colorScheme: "dark" })).newPage();
+await p.goto("https://signalout.vercel.app/", { waitUntil: "networkidle" });
+await p.waitForTimeout(1200);
+await p.locator("#askBtn").scrollIntoViewIfNeeded();
+await p.evaluate(() => scrollBy(0, document.getElementById("askBtn").getBoundingClientRect().top - 430));
+await p.waitForTimeout(800);
+await p.screenshot({ path: "public/shots/site-ask-before.png" });
+console.log("btn", JSON.stringify(await p.locator("#askBtn").boundingBox()));
+await p.locator("#askBtn").click(); await p.waitForTimeout(3500);
+console.log(await p.locator("#askOut").innerText(), JSON.stringify(await p.locator("#askOut").boundingBox()));
+await p.screenshot({ path: "public/shots/site-ask.png" });
+await b.close();

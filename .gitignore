@@ -11,3 +11,7 @@ contracts/out/SignalOut.sol/*
 !contracts/out/SignalOut.sol/SignalOut.json
 __pycache__/
 .DS_Store
+# video: renders, stills and regenerable audio
+video/out/
+video/stills/
+video/public/sfx/
