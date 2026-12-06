@@ -1,13 +1,14 @@
 {
- "processor": "0xFeAc623d23146f6b423d7dBF4F757D0699EF66Ba",
- "transistors": "0xCfE99146590A98fCF86b91CC2bdb2ba9881C2FEC",
- "chipId": "1",
- "signalOut": "0xd88634BaD2119BCC51675Ea85DE15370649A1Ac1",
- "tapeoutTx": "0xead20fe1ace2b99578fc295148ba0c5465d98f07e34b60dbe28dc6ee352fc866",
- "deployTx": "0xd7b70bc157cd01572a0d8c0df385ba16e91fc4bf522ca00896b0f5c2c39d7690",
- "site": "https://signalout.vercel.app",
- "github": "https://github.com/pruvnetwork/signalout",
- "openTx": "0x2d0dd69765661d9d0830ab211cb5aee201861b1d5de40e6677b5102bab236314",
- "settleTx": "0x8aff87398c346ca111474dce652c587e93c742df6ed6808cc5ab2d0b7e2d37a3",
- "fraudTx": "0x466ad705c7c5b258c39cde5d87736735ce00820b79226e9c5afa4441cf1f0fb3"
+  "processor": "0xFeAc623d23146f6b423d7dBF4F757D0699EF66Ba",
+  "transistors": "0xCfE99146590A98fCF86b91CC2bdb2ba9881C2FEC",
+  "chipId": "1",
+  "signalOut": "0xd88634BaD2119BCC51675Ea85DE15370649A1Ac1",
+  "tapeoutTx": "0xead20fe1ace2b99578fc295148ba0c5465d98f07e34b60dbe28dc6ee352fc866",
+  "deployTx": "0xd7b70bc157cd01572a0d8c0df385ba16e91fc4bf522ca00896b0f5c2c39d7690",
+  "site": "https://signalout.vercel.app",
+  "github": "https://github.com/pruvnetwork/signalout",
+  "openTx": "0x2d0dd69765661d9d0830ab211cb5aee201861b1d5de40e6677b5102bab236314",
+  "settleTx": "0x8aff87398c346ca111474dce652c587e93c742df6ed6808cc5ab2d0b7e2d37a3",
+  "fraudTx": "0x466ad705c7c5b258c39cde5d87736735ce00820b79226e9c5afa4441cf1f0fb3",
+  "video": "https://youtu.be/gwzFY9Kbj9A"
 }

@@ -40,4 +40,4 @@ export const PROOF = [
   { key: "settle", tx: "0x8aff87398c346ca111474dce652c587e93c742df6ed6808cc5ab2d0b7e2d37a3" },
   { key: "fraud", tx: "0x466ad705c7c5b258c39cde5d87736735ce00820b79226e9c5afa4441cf1f0fb3" , alarm: true },
 ];
-export const LINKS = { video: "", github: "https://github.com/pruvnetwork/signalout" };
+export const LINKS = { video: "https://youtu.be/gwzFY9Kbj9A", github: "https://github.com/pruvnetwork/signalout" };

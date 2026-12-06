@@ -4,7 +4,7 @@
 
 > TapeOut removed the server. SignalOut removes the network.
 
-[中文说明](#中文) · Live site: https://signalout.vercel.app · Simulator: https://signalout.vercel.app/try.html · Video (≤ 3 min): `TBD`
+[中文说明](#中文) · Live site: https://signalout.vercel.app · Simulator: https://signalout.vercel.app/try.html · Video (≤ 3 min): https://youtu.be/gwzFY9Kbj9A
 
 ---
 
