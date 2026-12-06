@@ -142,11 +142,11 @@ document.querySelectorAll(".copy").forEach((b) => b.addEventListener("click", as
 }));
 
 // --------------------------------------------------------- open on phone
-QRCode.toString(new URL("app.html", location.href).href.split("?")[0], { type: "svg", margin: 0 })
+QRCode.toString(new URL("app", location.href).href.split("?")[0], { type: "svg", margin: 0 })
   .then((svg) => { $("#phoneQR").innerHTML = svg; }).catch(() => {});
 
 // ---------------------------------------------------------------- links
-if (LINKS.video) { $("#videoLink").href = LINKS.video; $("#jVideo").href = LINKS.video; } else $("#videoLink").href = "try.html";
+if (LINKS.video) { $("#videoLink").href = LINKS.video; $("#jVideo").href = LINKS.video; } else $("#videoLink").href = "try";
 if (LINKS.github) $("#ghLink").href = LINKS.github; else $("#ghLink").remove();
 
 // --------------------------------------------------------------- reveal

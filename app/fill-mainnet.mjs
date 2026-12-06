@@ -76,7 +76,7 @@ const rows = {
 };
 for (const [k, v] of Object.entries(rows)) rd = rd.replace(new RegExp(`\\| ${k.replace(/[()]/g, "\\$&")} \\| [^\\n]*`), `| ${k} | ${v} |`);
 rd = rd.replace("Processor `TBD`, circuit `#TBD`.", `Processor ${a(M.processor)}, circuit \`#${M.chipId}\`.`);
-if (M.site) rd = rd.replace("Live site: `TBD` · Simulator: `TBD/try.html`", `Live site: ${M.site} · Simulator: ${M.site.replace(/\/$/, "")}/try.html`);
+if (M.site) rd = rd.replace("Live site: `TBD` · Simulator: `TBD/try.html`", `Live site: ${M.site} · Simulator: ${M.site.replace(/\/$/, "")}/try`);
 if (M.video) rd = rd.replace("Video (≤ 3 min): `TBD`", `Video (≤ 3 min): ${M.video}`);
 fs.writeFileSync(rdPath, rd);
 console.log("✓ README.md");
