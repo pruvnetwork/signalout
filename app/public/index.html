@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07090a">
+<title>SignalOut · Payments that work when the signal is out</title>
+<meta name="description" content="An offline payment rule chip on X Layer, built on TapeOut. Your phone runs the same chip with no signal; the chain replays it when you are back online.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SignalOut · Payments that work when the signal is out">
+<meta property="og:description" content="An offline payment rule chip on X Layer, built on TapeOut. The phone decides offline; the chain replays the same chip.">
+<meta property="og:image" content="og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="og.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.classList.remove("no-js")</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container">
+    <a class="logo" href="#top" aria-label="SignalOut">
+      <!--LOGO-->
+      SignalOut
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#judges" data-i18n="nav.judges">For judges</a>
+      <a href="#proof" data-i18n="nav.proof">Proof</a>
+      <a href="#how" data-i18n="nav.how">How it works</a>
+      <a href="#chip" data-i18n="nav.chip">The chip</a>
+            <a href="try.html" data-i18n="nav.try">Simulator</a>
+    </nav>
+    <div class="nav-right">
+      <button class="lang-switch" type="button" data-i18n="lang.switch" aria-label="Language">中文</button>
+      <a class="btn btn-sig btn-sm" href="try.html"><span data-i18n="nav.cta">Try it now</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="sec hero night grain">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow rv" data-i18n="hero.eyebrow">Offline payment rule chip · TapeOut · X Layer</span>
+        <h1 class="display rv" style="margin-top:28px">
+          <span data-i18n="hero.h1a">Payments that work</span>
+          <span class="dim" data-i18n="hero.h1b">when the signal is out.</span>
+        </h1>
+        <p class="lead rv" data-i18n="hero.sub">A payment rule is etched into a TapeOut chip on X Layer. Your phone runs the very same chip with no signal; the chain replays it when you are back online.</p>
+        <div class="hero-ctas rv">
+          <a class="btn btn-sig" href="try.html"><span data-i18n="hero.cta1">Try it in 2 minutes</span><span class="arr">→</span></a>
+          <a class="btn btn-ghost" id="videoLink" href="#" target="_blank" rel="noopener"><span data-i18n="hero.cta2">Watch the video</span></a>
+        </div>
+        <p class="hero-note rv" data-i18n="hero.note">The simulator runs in your browser. No wallet, no sign-up.</p>
+      </div>
+      <div class="hero-art rv">
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="island"></div>
+            <div class="sbar"><span>09:41</span><span class="pill-off"><i></i><span data-i18n="phone.nosignal">NO SIGNAL</span></span></div>
+            <div class="hstage" id="hstage">
+              <div class="hs hs-req">
+                <div class="hs-label" data-i18n="hero.s1">Request from the courier</div>
+                <div class="amt">$0.30</div>
+                <div class="to"><span data-i18n="phone.to">to</span> 0x7099…79C8</div>
+                <div class="hs-pay"><span data-i18n="app.payBtn">Pay</span></div>
+              </div>
+              <div class="hs hs-run">
+                <div class="hs-label" data-i18n="hero.s2">Running the chip…</div>
+                <div class="mini" id="miniGates"></div>
+                <div class="hs-rule" data-i18n="how.rule.v">1¢ ≤ amount ≤ $0.40 · at most 5 payments · total ≤ $1.00</div>
+              </div>
+              <div class="hs hs-yes on">
+                <div class="ok-badge"><span class="tick">✓</span><span data-i18n="phone.yes">Chip says yes</span></div>
+                <div class="amt">$0.30</div>
+                <div class="to"><span data-i18n="phone.to">to</span> 0x7099…79C8</div>
+                <div class="qrbox"><!--HERO_QR--></div>
+                <div class="foot"><span data-i18n="phone.show">Show this to the receiver</span><br><span data-i18n="phone.signed">Signed offline · slip #2</span></div>
+              </div>
+              <div class="hs hs-done">
+                <div class="done-mark">✓</div>
+                <div class="hs-big" data-i18n="hero.s3">Courier accepted</div>
+                <div class="to" data-i18n="hero.s3b">checked with the same chip · no signal</div>
+              </div>
+            </div>
+            <div class="hdots" aria-hidden="true"><i></i><i></i><i class="on"></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="stats">
+        <div class="stat rv"><b data-i18n="stat.1v">2³⁶</b><span data-i18n="stat.1l">inputs checked: every case the chip can see</span></div>
+        <div class="stat rv"><b data-i18n="stat.2v">0</b><span data-i18n="stat.2l">network calls to make a payment</span></div>
+        <div class="stat rv"><b data-i18n="stat.3v">1 chip</b><span data-i18n="stat.3l">the same bytes on the phone and on chain</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOR JUDGES -->
+  <section class="sec night night2 judges" id="judges">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow rv" data-i18n="j.eyebrow">For judges · the 30-second version</span>
+        <h2 class="h2 rv" data-i18n="j.h">Five criteria, five pieces of evidence.</h2>
+      </div>
+      <div class="jgrid rv">
+        <a class="jcard" href="#market"><span class="n">01</span><b data-i18n="j.1t"></b><p data-i18n="j.1"></p><em><span data-i18n="j.1l"></span> →</em></a>
+        <a class="jcard" href="#chip"><span class="n">02</span><b data-i18n="j.2t"></b><p data-i18n="j.2"></p><em><span data-i18n="j.2l"></span> →</em></a>
+        <a class="jcard" href="#proof"><span class="n">03</span><b data-i18n="j.3t"></b><p data-i18n="j.3"></p><em><span data-i18n="j.3l"></span> →</em></a>
+        <a class="jcard" href="try.html"><span class="n">04</span><b data-i18n="j.4t"></b><p data-i18n="j.4"></p><em><span data-i18n="j.4l"></span> →</em></a>
+        <a class="jcard" id="jVideo" href="try.html" target="_blank" rel="noopener"><span class="n">05</span><b data-i18n="j.5t"></b><p data-i18n="j.5"></p><em><span data-i18n="j.5l"></span> →</em></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF -->
+  <section class="sec night night2" id="proof">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow rv" data-i18n="proof.eyebrow">01 · Proof</span>
+        <h2 class="h2 rv" data-i18n="proof.h">Every step is a transaction on X Layer.</h2>
+        <p class="lead rv" data-i18n="proof.sub">Open any row on OKLink. Nothing on this list is a mock-up.</p>
+      </div>
+      <div class="proof rv" id="proofRows"></div>
+      <div class="honest">
+        <div class="rv"><h3 data-i18n="real.h">Real</h3><ul>
+          <li data-i18n="real.1"></li><li data-i18n="real.2"></li><li data-i18n="real.3"></li>
+          <li data-i18n="real.4"></li><li data-i18n="real.5"></li><li data-i18n="real.6"></li></ul></div>
+        <div class="not rv"><h3 data-i18n="not.h">Not claimed</h3><ul>
+          <li data-i18n="not.1"></li><li data-i18n="not.2"></li><li data-i18n="not.3"></li><li data-i18n="not.4"></li></ul></div>
+        <div class="next rv"><h3 data-i18n="next.h">Next</h3><ol>
+          <li data-i18n="next.1"></li><li data-i18n="next.2"></li><li data-i18n="next.3"></li><li data-i18n="next.4"></li></ol></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="sec" id="problem">
+    <div class="container split">
+      <div>
+        <span class="eyebrow rv" data-i18n="prob.eyebrow">02 · The problem</span>
+        <h2 class="h2 rv" data-i18n="prob.h">When the network drops, so does the till.</h2>
+      </div>
+      <div class="prose">
+        <p class="rv" data-i18n="prob.1"></p>
+        <p class="rv" data-i18n="prob.2"></p>
+        <p class="rv" data-i18n="prob.3"></p>
+        <div class="quote rv" data-i18n="prob.q">TapeOut removed the server. SignalOut removes the network.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="sec paper2" id="how">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow rv" data-i18n="how.eyebrow">03 · How it works</span>
+        <h2 class="h2 rv" data-i18n="how.h">One rule, two places, same bits.</h2>
+      </div>
+      <div class="steps rv">
+        <div class="step"><span class="n">01</span><span class="net tag-on" data-i18n="app.online">online</span><h3 data-i18n="how.1t">Lock</h3><p data-i18n="how.1"></p></div>
+        <div class="step"><span class="n">02</span><span class="net tag-off" data-i18n="app.offline">offline</span><h3 data-i18n="how.2t">Pay offline</h3><p data-i18n="how.2"></p></div>
+        <div class="step"><span class="n">03</span><span class="net tag-off" data-i18n="app.offline">offline</span><h3 data-i18n="how.3t">Verify offline</h3><p data-i18n="how.3"></p></div>
+        <div class="step"><span class="n">04</span><span class="net tag-on" data-i18n="app.online">online</span><h3 data-i18n="how.4t">Collect</h3><p data-i18n="how.4"></p></div>
+      </div>
+      <div class="rule rv"><small data-i18n="how.rule">The rule in the chip</small><code data-i18n="how.rule.v">1¢ ≤ amount ≤ $0.40 · at most 5 payments · total ≤ $1.00</code></div>
+    </div>
+  </section>
+
+  <!-- CHIP LAB -->
+  <section class="sec night grain" id="chip">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow rv" data-i18n="chip.eyebrow">04 · The chip</span>
+        <h2 class="h2 rv" data-i18n="chip.h">430 NAND gates. 20 latches. On X Layer.</h2>
+        <p class="lead rv" data-i18n="chip.p"></p>
+      </div>
+      <div class="lab">
+        <div class="controls rv">
+          <div class="ctl"><label for="inAmt"><span data-i18n="chip.amount">Amount</span><output id="oAmt">$0.30</output></label><input id="inAmt" type="range" min="0" max="60" value="30"></div>
+          <div class="ctl"><label for="inTot"><span data-i18n="chip.spent">Already spent</span><output id="oTot">$0.40</output></label><input id="inTot" type="range" min="0" max="100" value="40"></div>
+          <div class="ctl"><label for="inCnt"><span data-i18n="chip.count">Payments made</span><output id="oCnt">1</output></label><input id="inCnt" type="range" min="0" max="5" value="1"></div>
+          <div class="verdict-big yes" id="verdict" aria-live="polite"><span class="v" id="vWord">Allow</span><span class="why" id="vWhy"></span></div>
+          <div class="ask-chain"><button class="btn btn-ghost btn-sm" id="askBtn" type="button"><span class="dot"></span><span data-i18n="chain.ask">Ask X Layer</span></button><span id="askOut" class="ask-out" aria-live="polite"></span></div>
+          <dl class="facts">
+            <dt data-i18n="chip.f.proc">Processor</dt><dd id="fProc">–</dd>
+            <dt data-i18n="chip.f.id">Circuit ID</dt><dd id="fId">–</dd>
+            <dt data-i18n="chip.f.hash">Netlist keccak256</dt><dd id="fHash">–</dd>
+            <dt data-i18n="chip.f.check">Exhaustive check</dt><dd data-i18n="chip.f.check.v"></dd>
+          </dl>
+        </div>
+        <div class="board rv"><div class="gates" id="gates"></div><small data-i18n="chip.lit"></small></div>
+      </div>
+      <div class="verify rv">
+        <div class="verify-head"><h3 data-i18n="v.h">Don't trust us. Check it yourself.</h3><p data-i18n="v.p"></p></div>
+        <div class="cmd"><span class="n">1</span><div><p data-i18n="v.1"></p><pre><code id="cmd1"></code></pre></div><button class="copy" data-copy="cmd1" data-i18n="v.copy">Copy</button></div>
+        <div class="cmd"><span class="n">2</span><div><p data-i18n="v.2"></p><pre><code id="cmd2"></code></pre></div><button class="copy" data-copy="cmd2" data-i18n="v.copy">Copy</button></div>
+        <div class="cmd"><span class="n">3</span><div><p data-i18n="v.3"></p><pre><code id="cmd3">cd circuit &amp;&amp; python3 verify.py</code></pre></div><button class="copy" data-copy="cmd3" data-i18n="v.copy">Copy</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHEAT -->
+  <section class="sec" id="cheat">
+    <div class="container split">
+      <div>
+        <span class="eyebrow rv" data-i18n="cheat.eyebrow">05 · If a phone cheats</span>
+        <h2 class="h2 rv" data-i18n="cheat.h">A rewound phone gets caught. The courier still gets paid.</h2>
+        <ol class="timeline rv" style="margin-top:48px">
+          <li data-n="1" data-i18n="cheat.1"></li>
+          <li data-n="2" class="hot" data-i18n="cheat.2"></li>
+          <li data-n="3" data-i18n="cheat.3"></li>
+          <li data-n="4" class="good" data-i18n="cheat.4"></li>
+          <li data-n="5" data-i18n="cheat.5"></li>
+        </ol>
+      </div>
+      <div style="position:sticky;top:120px">
+        <div class="ledger rv">
+          <div class="hd">SignalOut · tab #1</div>
+          <div class="r"><span>open · spendable / bond</span><b>$1.00 / $2.00</b></div>
+          <div class="r"><span>settle · courier A · slips #0–#2</span><b>$1.00</b></div>
+          <div class="r bond"><span>settle · courier B · slip #0′</span><b>$0.40 · bond</b></div>
+          <div class="r"><span>close · bond → 0x…dEaD</span><b>$1.60</b></div>
+          <div class="flag">FraudProven(tab 1, seq 0) · owner + device key blacklisted</div>
+        </div>
+        <p class="limit rv" data-i18n="cheat.limit"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARKET -->
+  <section class="sec paper2" id="market">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow rv" data-i18n="mk.eyebrow">06 · Who it's for</span>
+        <h2 class="h2 rv" data-i18n="mk.h">Built for the last metre, where the signal isn't.</h2>
+      </div>
+      <div class="mgrid rv">
+        <div><b data-i18n="mk.1t"></b><p data-i18n="mk.1"></p></div>
+        <div><b data-i18n="mk.2t"></b><p data-i18n="mk.2"></p></div>
+        <div><b data-i18n="mk.3t"></b><p data-i18n="mk.3"></p></div>
+        <div><b data-i18n="mk.4t"></b><p data-i18n="mk.4"></p></div>
+      </div>
+      <div class="model rv">
+        <div><h3 data-i18n="mk.bh">How it makes money</h3>
+          <ol><li data-i18n="mk.b1"></li><li data-i18n="mk.b2"></li><li data-i18n="mk.b3"></li></ol></div>
+        <p class="why" data-i18n="mk.why"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ECOSYSTEM -->
+  <section class="sec night night2">
+    <div class="container">
+      <div class="sec-head"><span class="eyebrow rv" data-i18n="eco.eyebrow">06 · Built on TapeOut</span></div>
+      <div class="eco rv">
+        <div><b data-i18n="eco.1t">Own processor</b><p data-i18n="eco.1"></p></div>
+        <div><b data-i18n="eco.2t">TAP-02 netlist</b><p data-i18n="eco.2"></p></div>
+        <div><b data-i18n="eco.3t">processor.step</b><p data-i18n="eco.3"></p></div>
+        <div><b data-i18n="eco.4t">USD₮0</b><p data-i18n="eco.4"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="sec night cta grain">
+    <div class="container">
+      <h2 class="h2 rv" data-i18n="cta.h">Try both phones in your browser.</h2>
+      <p class="lead rv" data-i18n="cta.p"></p>
+      <div class="hero-ctas rv">
+        <a class="btn btn-sig" href="try.html"><span data-i18n="cta.1">Open the simulator</span><span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="app.html"><span data-i18n="cta.2">Open the app</span></a>
+      </div>
+      <div class="phoneqr rv">
+        <div class="pq" id="phoneQR" role="img" aria-label="QR code: open the SignalOut app on your phone"></div>
+        <div><b data-i18n="phoneqr.h">Open it on your phone</b><p data-i18n="phoneqr.p"></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <span data-i18n="foot">SignalOut · built for TapeOut Accelerate on X Layer</span>
+    <nav><a id="ghLink" href="#" target="_blank" rel="noopener">GitHub</a><a href="try.html" data-i18n="nav.try">Simulator</a><a href="app.html" data-i18n="cta.2">Open the app</a></nav>
+  </div>
+</footer>
+
+<script type="module" src="site.js"></script>
+</body>
+</html>

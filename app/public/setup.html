@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SignalOut · setup</title><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="app.css">
+<style>#log div{padding:10px 0;border-bottom:1px solid var(--n-line);font-size:14px;color:var(--n-text);word-break:break-all}#log a{color:var(--sig)}#log .err{color:var(--alarm)}#log .done{color:var(--sig)}#log textarea{margin-top:8px;min-height:140px}</style>
+</head><body><div class="wrap">
+<header><span class="brand"><b>Signal</b>Out</span><span class="signal on" id="net"></span></header>
+<h2>One-time setup</h2>
+<p class="small">Creates the SignalOut processor on TapeOut, tapes out the rule chip (<span id="chip"></span>) and deploys the SignalOut contract. Each step is simulated first, then you confirm it in your wallet. Needs about 0.12 BEM and 0.01 OKB. Safe to run again: it resumes where it stopped.</p>
+<button class="primary" id="go">Connect wallet &amp; start</button>
+<div id="log"></div>
+</div><script type="module" src="setup.js"></script></body></html>

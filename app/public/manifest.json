@@ -1,0 +1,1 @@
+{"name": "SignalOut", "short_name": "SignalOut", "start_url": "app.html", "display": "standalone", "background_color": "#07090a", "theme_color": "#07090a", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}

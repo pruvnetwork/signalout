@@ -1,0 +1,13 @@
+# internal notes (not part of the submission)
+CLAUDE.md
+docs/
+# build output / deps
+node_modules/
+app/dist/
+contracts/cache/
+contracts/out/*
+!contracts/out/SignalOut.sol/
+contracts/out/SignalOut.sol/*
+!contracts/out/SignalOut.sol/SignalOut.json
+__pycache__/
+.DS_Store

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07090a">
+<title>SignalOut · Simulator</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="SignalOut · Payments that work when the signal is out">
+<meta property="og:description" content="An offline payment rule chip on X Layer, built on TapeOut. The phone decides offline; the chain replays the same chip.">
+<meta property="og:image" content="og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="og.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="try.css">
+</head>
+<body class="night">
+<header class="nav">
+  <div class="container">
+    <a class="logo" href="index.html" aria-label="SignalOut"><!--LOGO-->SignalOut</a>
+    <div class="nav-right">
+      <button class="lang-switch" type="button" data-i18n="lang.switch">中文</button>
+      <a class="btn btn-ghost btn-sm" href="app.html" data-i18n="cta.2">Open the app</a>
+    </div>
+  </div>
+</header>
+
+<main class="sim grain">
+  <div class="container">
+    <div class="sim-head">
+      <span class="eyebrow" data-i18n="sim.eyebrow">Simulator · no wallet needed</span>
+      <h1 class="h2" data-i18n="sim.h">Two phones, no signal.</h1>
+      <p class="lead" data-i18n="sim.sub"></p>
+      <button class="btn btn-sig" id="autoBtn" type="button" style="margin-top:28px"><span class="play">▶</span><span id="autoLabel" data-i18n="sim.auto">Auto-play · 40 s</span></button>
+    </div>
+
+    <ol class="guide">
+      <li><span>1</span><b data-i18n="sim.g1"></b></li>
+      <li><span>2</span><b data-i18n="sim.g2"></b></li>
+      <li><span>3</span><b data-i18n="sim.g3"></b></li>
+      <li><span>4</span><b data-i18n="sim.g4"></b></li>
+      <li><span>5</span><b data-i18n="sim.g5"></b></li>
+    </ol>
+
+    <div class="caption" id="caption" aria-live="polite"></div>
+
+    <div class="stage">
+      <div class="phone sim-phone"><div class="screen"><div class="island"></div><div id="payer" class="ph" aria-live="polite" aria-label="Payer phone"></div></div></div>
+      <div class="gap" aria-hidden="true">
+        <div class="gap-line"></div>
+        <div id="token" class="token">▦</div>
+        <span class="gap-label" data-i18n="sim.air">Air gap · QR only</span>
+      </div>
+      <div class="phone sim-phone"><div class="screen"><div class="island"></div><div id="courier" class="ph" aria-live="polite" aria-label="Courier phone"></div></div></div>
+    </div>
+
+    <div class="sim-bottom">
+      <div class="chain-panel" id="chainPanel" aria-live="polite"></div>
+      <div class="sim-actions">
+        <button class="btn btn-sig" id="collect" data-i18n="sim.goOnline">Back online: collect everything</button>
+        <button class="btn btn-ghost" id="reset" data-i18n="sim.reset">Start over</button>
+      </div>
+    </div>
+  </div>
+</main>
+<script type="module" src="try.js"></script>
+</body>
+</html>
