@@ -40,4 +40,5 @@ await build({ ...common, entryPoints: ["src/site.js"], outfile: "dist/site.js" }
 await build({ ...common, entryPoints: ["src/try.js"], outfile: "dist/try.js" });
 await build({ ...common, entryPoints: ["src/main.js"], outfile: "dist/app.js" });
 await build({ ...common, entryPoints: ["src/setup.js"], outfile: "dist/setup.js" });
+await build({ ...common, entryPoints: ["src/demo.js"], outfile: "dist/demo.js" });
 console.log("built dist/");

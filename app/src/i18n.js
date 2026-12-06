@@ -100,7 +100,7 @@ const D = {
     "j.2t": "Innovation", "j.2": "One payment rule that runs bit for bit on a phone with no signal and on chain: the same TapeOut netlist in both places.", "j.2l": "Run the chip",
     "j.3t": "Ecosystem", "j.3": "Our own TapeOut processor, a TAP-02 circuit, settlement through processor.step, balances in USD₮0.", "j.3l": "On-chain proof",
     "j.4t": "Readiness", "j.4": "A web app that pays in airplane mode, a two-phone simulator, an exhaustively checked chip, a fork-tested contract.", "j.4l": "Try it",
-    "j.5t": "Demo", "j.5": "Under three minutes: two real phones in airplane mode, and a double spend caught on X Layer.", "j.5l": "Watch",
+    "j.5t": "Demo", "j.5": "Under three minutes: the real app paying with no network, and a double spend caught on X Layer mainnet.", "j.5l": "Watch",
 
     "mk.eyebrow": "06 · Who it's for",
     "mk.h": "Built for the last metre, where the signal isn't.",
@@ -309,7 +309,7 @@ const D = {
     "j.2t": "创新性", "j.2": "同一条支付规则，在无信号的手机上和链上逐位运行：两处使用同一份 TapeOut 网表。", "j.2l": "运行芯片",
     "j.3t": "生态集成", "j.3": "自有 TapeOut 处理器、TAP-02 电路、通过 processor.step 结算、USD₮0 余额。", "j.3l": "链上证明",
     "j.4t": "完成度", "j.4": "飞行模式下可付款的网页应用、双手机模拟器、穷举验证的芯片、经主网分叉测试的合约。", "j.4l": "立即体验",
-    "j.5t": "演示", "j.5": "三分钟以内：两部处于飞行模式的真机，以及一次在 X Layer 上被抓获的双花。", "j.5l": "观看",
+    "j.5t": "演示", "j.5": "三分钟以内：真实应用在无网络下付款，以及一次在 X Layer 主网上被抓获的双花。", "j.5l": "观看",
 
     "mk.eyebrow": "06 · 适用人群",
     "mk.h": "为没有信号的最后一米而生。",

@@ -36,8 +36,8 @@ export const UNIT = 10_000n; // token units (6 decimals) per cent
 export const PROOF = [
   { key: "tapeout", tx: "0xead20fe1ace2b99578fc295148ba0c5465d98f07e34b60dbe28dc6ee352fc866" , },
   { key: "deploy", tx: "0xd7b70bc157cd01572a0d8c0df385ba16e91fc4bf522ca00896b0f5c2c39d7690" , },
-  { key: "open", tx: null },
-  { key: "settle", tx: null },
-  { key: "fraud", tx: null, alarm: true },
+  { key: "open", tx: "0x2d0dd69765661d9d0830ab211cb5aee201861b1d5de40e6677b5102bab236314" },
+  { key: "settle", tx: "0x8aff87398c346ca111474dce652c587e93c742df6ed6808cc5ab2d0b7e2d37a3" },
+  { key: "fraud", tx: "0x466ad705c7c5b258c39cde5d87736735ce00820b79226e9c5afa4441cf1f0fb3" , alarm: true },
 ];
 export const LINKS = { video: "", github: "https://github.com/pruvnetwork/signalout" };

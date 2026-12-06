@@ -6,5 +6,8 @@
  "tapeoutTx": "0xead20fe1ace2b99578fc295148ba0c5465d98f07e34b60dbe28dc6ee352fc866",
  "deployTx": "0xd7b70bc157cd01572a0d8c0df385ba16e91fc4bf522ca00896b0f5c2c39d7690",
  "site": "https://signalout.vercel.app",
- "github": "https://github.com/pruvnetwork/signalout"
+ "github": "https://github.com/pruvnetwork/signalout",
+ "openTx": "0x2d0dd69765661d9d0830ab211cb5aee201861b1d5de40e6677b5102bab236314",
+ "settleTx": "0x8aff87398c346ca111474dce652c587e93c742df6ed6808cc5ab2d0b7e2d37a3",
+ "fraudTx": "0x466ad705c7c5b258c39cde5d87736735ce00820b79226e9c5afa4441cf1f0fb3"
 }

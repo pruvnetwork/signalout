@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SignalOut · mainnet demo</title><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="app.css">
+<style>#log div{padding:10px 0;border-bottom:1px solid var(--n-line);font-size:14px;color:var(--n-text);word-break:break-all}#log a{color:var(--sig)}#log .err{color:var(--alarm)}#log .done{color:var(--sig)}#log textarea{margin-top:8px;min-height:140px}</style>
+</head><body><div class="wrap">
+<header><span class="brand"><b>Signal</b>Out</span><span class="signal on" id="net"></span></header>
+<h2>Mainnet demo</h2>
+<p class="small">Loads a $1.00 offline balance (+ $2.00 bond) on X Layer, collects three offline payments, then a double-spent one that the chain catches and pays from the bond. You only confirm 6 transactions in your wallet. Safe to run again: it resumes where it stopped.</p>
+<button class="primary" id="go">Start</button>
+<div id="log"></div>
+</div><script type="module" src="demo.js"></script></body></html>

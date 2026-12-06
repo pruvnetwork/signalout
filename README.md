@@ -88,9 +88,9 @@ Want it real? Open `app.html` on two phones, load a tab with OKX Wallet, then sw
 | Rule chip (circuit ID) | `#1` |
 | Tape-out transaction | [`0xead20fe1…`](https://www.oklink.com/xlayer/tx/0xead20fe1ace2b99578fc295148ba0c5465d98f07e34b60dbe28dc6ee352fc866) |
 | SignalOut contract | [`0xd88634BaD2119BCC51675Ea85DE15370649A1Ac1`](https://www.oklink.com/xlayer/address/0xd88634BaD2119BCC51675Ea85DE15370649A1Ac1) |
-| Load an offline balance | `TBD` |
-| Collect an offline payment | `TBD` |
-| Double spend caught, paid from bond | `TBD` |
+| Load an offline balance | [`0x2d0dd697…`](https://www.oklink.com/xlayer/tx/0x2d0dd69765661d9d0830ab211cb5aee201861b1d5de40e6677b5102bab236314) |
+| Collect an offline payment | [`0x8aff8739…`](https://www.oklink.com/xlayer/tx/0x8aff87398c346ca111474dce652c587e93c742df6ed6808cc5ab2d0b7e2d37a3) |
+| Double spend caught, paid from bond | [`0x466ad705…`](https://www.oklink.com/xlayer/tx/0x466ad705c7c5b258c39cde5d87736735ce00820b79226e9c5afa4441cf1f0fb3) |
 
 Token: USD₮0 `0x779Ded0c9e1022225f8E0630b35a9b54bE713736`. TapeOut factory: `0x1f09DAeFA827f02CBb40967cc91b259763760761`.
 
